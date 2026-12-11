@@ -1,2 +1,0 @@
-mapping_id,evidence_id,construct_id,construct_version,classification,rationale,alternative_explanations,contradictory_evidence,limitations,record_type
-MAP-DEMO-001,EVD-DEMO-001,LIF-01,0.1.0,Insufficient information,A newsletter alone does not establish milieu control.,Ordinary organisational communication.,Not supplied; not evidence of absence.,Construct provisional; educational use only.,Synthetic
