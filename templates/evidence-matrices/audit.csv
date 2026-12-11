@@ -1,2 +1,0 @@
-audit_id,record_id,date,activity,ai_tool,verification,decision,limitations
-AUD-DEMO-001,MAP-DEMO-001,,AI-assisted synthetic example drafting,ChatGPT,Human review pending,Deferred,No empirical data or validation.
